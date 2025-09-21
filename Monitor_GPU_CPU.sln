@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Monitor_GPU_CPU", "Monitor_GPU_CPU.pyproj", "{669CBF6D-1568-4BB6-9D28-052235B86B83}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{669CBF6D-1568-4BB6-9D28-052235B86B83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{669CBF6D-1568-4BB6-9D28-052235B86B83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {472AFA8D-BFF8-44D3-95EC-22B18E1D9078}
+	EndGlobalSection
+EndGlobal
